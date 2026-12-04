@@ -1,0 +1,24 @@
+Intuera Plugin License
+
+Copyright (c) 2026 Intuera. All rights reserved.
+
+This plugin (the command files, manifests and documentation in this repository) is
+provided so that holders of an Intuera account can use the Intuera service from Claude
+Code and other compatible AI assistants.
+
+You may install, run and update the plugin for use with your own Intuera account, for
+your own business and the shops you are authorised to work on.
+
+You may not, without written permission from Intuera:
+  - copy, modify, translate or redistribute the plugin or any part of it, except as
+    needed to install and run it;
+  - use the plugin, its commands or their wording in another product or service, or
+    to build a competing product or service;
+  - remove or alter this notice.
+
+Use of the Intuera service itself is governed by the Intuera Terms of Service at
+https://research.intuera.eu/terms/.
+
+THE PLUGIN IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. TO
+THE EXTENT PERMITTED BY LAW, INTUERA IS NOT LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY ARISING FROM THE PLUGIN OR ITS USE.

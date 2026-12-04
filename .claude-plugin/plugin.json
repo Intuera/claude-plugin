@@ -1,0 +1,53 @@
+{
+  "name": "intuera",
+  "displayName": "Intuera",
+  "description": "Audit, prioritise, design, build and report on your shop, grounded in Intuera research. Type /intuera to see every command; start with /intuera:init <your shop>.",
+  "version": "0.23.1",
+  "author": {
+    "name": "Intuera",
+    "url": "https://research.intuera.eu/"
+  },
+  "license": "LicenseRef-Intuera-Proprietary",
+  "homepage": "https://research.intuera.eu/",
+  "repository": "https://github.com/intuera/claude-plugin",
+  "icon": "https://research.intuera.eu/wp-content/uploads/2026/07/cropped-Favicon.jpg",
+  "documentationUrl": "https://research.intuera.eu/mcp/",
+  "supportUrl": "https://research.intuera.eu/contact/",
+  "privacyPolicyUrl": "https://research.intuera.eu/privacy-policy/",
+  "termsOfServiceUrl": "https://research.intuera.eu/terms/",
+  "keywords": [
+    "cro",
+    "ux",
+    "shopify",
+    "woocommerce",
+    "conversion",
+    "accessibility",
+    "design",
+    "ab-testing"
+  ],
+  "mcpServers": {
+    "intuera": {
+      "type": "http",
+      "url": "https://research.intuera.eu/wp-json/intuera/v1/mcp"
+    },
+    "playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.83",
+        "--headless",
+        "--isolated",
+        "--caps=pdf"
+      ]
+    },
+    "appbrowser": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.83",
+        "--isolated",
+        "--caps=pdf"
+      ]
+    }
+  }
+}

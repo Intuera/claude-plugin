@@ -1,0 +1,17 @@
+{
+  "name": "intuera",
+  "owner": {
+    "name": "Intuera",
+    "url": "https://research.intuera.eu/"
+  },
+  "description": "Intuera: research-backed CRO for your shop.",
+  "plugins": [
+    {
+      "name": "intuera",
+      "source": "./",
+      "description": "Audit, prioritise, design, build and report on your shop, grounded in Intuera research. Type /intuera to see every command; start with /intuera:init <your shop>.",
+      "version": "0.23.1",
+      "category": "ecommerce"
+    }
+  ]
+}
